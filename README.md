@@ -1,7 +1,5 @@
-# WordPress Coding Standards Docs
+This repository contains the source files for the WordPress Coding Standards documentation available on [developer.wordpress.org](https://developer.wordpress.org).
 
-This repo contains the source for the [WordPress Coding Standards](https://developer.wordpress.org/coding-standards/) on https://developer.wordpress.org
+When creating a new file, make sure to add it to the `manifest.json` file so it is included during the documentation build process.
 
-When creating new files, these must be added to the [manifest.json](https://github.com/WordPress/wpcs-docs/blob/master/manifest.json) file. 
-
-Removing files also requires updating the [manifest.json](https://github.com/WordPress/wpcs-docs/blob/master/manifest.json) file. After deletion and sync with DevHub, the page also needs to be manually deleted from DevHub.
+When removing a file, remember to update the `manifest.json` file as well. After the file is removed and the documentation is synced with DevHub, the corresponding page must also be manually deleted from DevHub.
